@@ -10,7 +10,7 @@ This repo is the official implementation of `Active Boundary Loss for Semantic S
 ## Dependencies
 
 - Python libarary:
-  - pytorch>=1.0
+  - pytorch>=1.5
   - torchvision
   - numpy
   - scipy
